@@ -1,0 +1,25 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências e arquivos gerados
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.log
+
+# Estado local do Obsidian
+cerebro-drive/.obsidian/workspace*.json
+cerebro-drive/.obsidian/cache/
+cerebro-drive/.trash/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
