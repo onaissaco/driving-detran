@@ -1,5 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import * as T from "three";
+import { batchRigid } from "./engine/vehicle";
 import { createState, step, fault, score, shift, isRoad } from "./sim";
 import { FixedStep } from "./engine/fixedStep";
 import { overlaps } from "./engine/collision";
@@ -15,6 +17,43 @@ const config = {
   weather: "sun",
   night: false,
 } as const;
+test("rodas agrupadas mantem o eixo local mesmo com pais deslocados e girados", () => {
+  for (const x of [-0.88, 0.88])
+    for (const z of [-1.2, 1.22]) {
+      const car = new T.Group(),
+        axle = new T.Group(),
+        wheel = new T.Group();
+      car.position.set(12, 0, -18);
+      car.rotation.y = 0.7;
+      axle.position.set(x, 0.365, z);
+      axle.rotation.y = 0.3;
+      car.add(axle);
+      axle.add(wheel);
+      const tire = new T.Mesh(
+        new T.TorusGeometry(0.265, 0.092, 12, 40),
+        new T.MeshStandardMaterial(),
+      );
+      tire.rotation.y = Math.PI / 2;
+      wheel.add(tire);
+      batchRigid(wheel);
+      for (const angle of [0, Math.PI / 2, Math.PI, Math.PI * 1.5]) {
+        wheel.rotation.x = angle;
+        car.updateMatrixWorld(true);
+        const bounds = new T.Box3().setFromObject(wheel),
+          center = bounds.getCenter(new T.Vector3());
+        assert.ok(
+          center.distanceTo(axle.getWorldPosition(new T.Vector3())) < 0.00001,
+        );
+        assert.ok(bounds.max.y - bounds.min.y < 0.73);
+      }
+      wheel.traverse((o) => {
+        if (o instanceof T.Mesh) {
+          o.geometry.dispose();
+          o.material.dispose();
+        }
+      });
+    }
+});
 test("trafego conserva continuidade nas esquinas e na volta completa", () => {
   const straight = 101.6,
     segment = straight + (Math.PI * 7) / 2;
@@ -70,9 +109,9 @@ test("colisao orientada distingue veiculos paralelos e cruzados", () => {
   assert.equal(overlaps(0, 0, 0, 1.8, 4, 0, 8, 0, 1.8, 4), false);
 });
 test("qualidade automatica reage a frames lentos e respeita limite", () => {
-  const adaptive = new AdaptiveResolution(0.85);
+  const adaptive = new AdaptiveResolution(1.1);
   for (let i = 0; i < 20; i++) adaptive.sample(35, 1000 / 60);
-  assert.equal(adaptive.scale, 0.5);
+  assert.equal(adaptive.scale, 0.85);
   const g = sanitizeGraphics({ ...preset("high"), scale: 8, distance: -5 });
   assert.equal(g.scale, 1.5);
   assert.equal(g.distance, 100);

@@ -20,6 +20,9 @@ export class PostPipeline {
       format: T.RGBAFormat,
       depthBuffer: true,
     });
+    target.samples = g.antialias
+      ? Math.min(4, renderer.capabilities.maxSamples)
+      : 0;
     this.composer = new EffectComposer(renderer, target);
     this.composer.addPass(new RenderPass(scene, camera));
     if (g.ao) {

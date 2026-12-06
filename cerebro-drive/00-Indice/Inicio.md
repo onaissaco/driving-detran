@@ -37,5 +37,6 @@ Crie as pastas temáticas quando houver conteúdo relevante. Nenhum conhecimento
 - [[Validacao-inicial]]: verificações e pendências da primeira versão.
 - [[Renderizacao-e-audio]]: arquitetura gráfica, física, áudio e limites da versão 0.2.
 - [[Qualidade-0.2-e-profiling]]: medições, testes e limites da verificação.
+- [[Rodas-e-hatch-0.2.1]]: correção do eixo das rodas, acabamento do hatch e antisserrilhado.
 
 Assinatura: Codex

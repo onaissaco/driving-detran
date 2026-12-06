@@ -22,7 +22,7 @@ Referencias: https://threejs.org/docs/pages/WebGPURenderer.html, https://threejs
 - `src/engine/collision.ts`: SAT em duas dimensoes para carrocerias orientadas.
 - `src/engine/traffic.ts`: percurso continuo com curvas de raio sete metros.
 - `src/engine/audio.ts`: sintese original por Web Audio, mixagem e audio espacial.
-- `src/engine/post.ts`: HDR interno, SSAO opcional, bloom discreto, OutputPass e SMAA, em chunk carregado sob demanda.
+- `src/engine/post.ts`: HDR interno, SSAO opcional, bloom discreto, OutputPass e SMAA, em chunk carregado sob demanda. Revisao apos relato de serrilhado: target HDR com MSAA de ate 4 amostras (limite da GPU), seguido de SMAA; maior custo de memoria e GPU. Canvas continua sem MSAA para evitar custo no framebuffer que nao recebe a cena principal.
 - `src/engine/settings.ts`, `src/engine/metrics.ts` e `src/GraphicsPanel.tsx`: perfis, adaptacao e diagnostico.
 
 ## Tecnicas implementadas

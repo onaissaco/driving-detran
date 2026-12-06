@@ -278,7 +278,7 @@ export default function World({
             ((navigator.hardwareConcurrency || 8) <= 4 ||
               ((navigator as Navigator & { deviceMemory?: number })
                 .deviceMemory || 8) <= 4)
-            ? Math.min(graphics.scale, 0.7)
+            ? Math.max(0.85, Math.min(graphics.scale, 1))
             : graphics.scale,
         );
       const forward = new T.Vector3(),

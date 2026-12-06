@@ -24,11 +24,11 @@ export const presetNames: Record<Preset, string> = {
 export function preset(p: Preset): Graphics {
   const levels = {
     low: [0.65, 0, 0, 110, 512],
-    medium: [0.85, 1024, 0, 170, 1024],
+    medium: [1, 1024, 0, 170, 1024],
     high: [1, 2048, 128, 230, 1024],
     ultra: [1.25, 2048, 256, 300, 2048],
     cinematic: [1.5, 4096, 256, 350, 2048],
-    auto: [0.85, 1024, 0, 180, 1024],
+    auto: [1, 1024, 0, 180, 1024],
   };
   const a = levels[p];
   return {
@@ -71,7 +71,7 @@ export class AdaptiveResolution {
   private slow = 0;
   private fast = 0;
   constructor(initial: number) {
-    this.scale = initial;
+    this.scale = Math.max(0.85, Math.min(1.25, initial));
   }
   sample(frameMs: number, target: number) {
     if (frameMs > target * 1.2) {
@@ -85,7 +85,7 @@ export class AdaptiveResolution {
       this.fast = 0;
     }
     if (this.slow >= 3) {
-      this.scale = Math.max(0.5, this.scale - 0.1);
+      this.scale = Math.max(0.85, this.scale - 0.1);
       this.slow = 0;
       return true;
     }

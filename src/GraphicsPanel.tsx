@@ -227,7 +227,7 @@ export default function GraphicsPanel({
         </div>
         <div className="graphics-checks">
           {[
-            ["antialias", "Antialiasing SMAA"],
+            ["antialias", "Suavizar bordas (MSAA + SMAA)"],
             ["ao", "Oclusão ambiente (SSAO)"],
             ["bloom", "Bloom discreto em luzes"],
             ["mirrors", "Retrovisor ao vivo no cockpit"],

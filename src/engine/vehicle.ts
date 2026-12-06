@@ -28,7 +28,7 @@ const box = (
   mesh(
     g,
     round
-      ? new RoundedBoxGeometry(s[0], s[1], s[2], 2, round)
+      ? new RoundedBoxGeometry(s[0], s[1], s[2], 4, round)
       : new T.BoxGeometry(s[0], s[1], s[2]),
     m,
     ...(p as [number, number, number]),
@@ -41,6 +41,31 @@ function panel(g: T.Object3D, vertices: number[], mat: T.Material) {
     "uv",
     new T.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2),
   );
+  geo.computeVertexNormals();
+  return mesh(g, geo, mat);
+}
+/** Smooth crowned sheet metal, with rounded ends instead of a cuboid. */
+function coachwork(g: T.Object3D, stations: number[][], mat: T.Material) {
+  const vertices: number[] = [],
+    indices: number[] = [],
+    uv: number[] = [];
+  const segments = 32;
+  stations.forEach(([z, width, y, height], row) => {
+    for (let j = 0; j <= segments; j++) {
+      const a = (j / segments) * Math.PI * 2;
+      vertices.push(Math.cos(a) * width, y + Math.sin(a) * height, z);
+      uv.push(j / segments, row / (stations.length - 1));
+      if (row && j) {
+        const b = row * (segments + 1) + j,
+          a0 = b - segments - 1;
+        indices.push(a0 - 1, b, b - 1, a0 - 1, a0, b);
+      }
+    }
+  });
+  const geo = new T.BufferGeometry();
+  geo.setAttribute("position", new T.Float32BufferAttribute(vertices, 3));
+  geo.setAttribute("uv", new T.Float32BufferAttribute(uv, 2));
+  geo.setIndex(indices);
   geo.computeVertexNormals();
   return mesh(g, geo, mat);
 }
@@ -61,7 +86,8 @@ function textMaterial(text: string, bg: string, fg: string) {
 }
 /** Merge only rigid components; wheels and instruments remain independent. */
 export function batchRigid(root: T.Object3D) {
-  root.updateMatrixWorld(true);
+  root.updateWorldMatrix(true, true);
+  const inverse = root.matrixWorld.clone().invert();
   const groups = new Map<T.Material, T.BufferGeometry[]>();
   const remove: T.Mesh[] = [];
   root.traverse((o) => {
@@ -71,7 +97,7 @@ export function batchRigid(root: T.Object3D) {
         (o.geometry.index
           ? o.geometry.toNonIndexed()
           : o.geometry.clone()
-        ).applyMatrix4(o.matrixWorld),
+        ).applyMatrix4(inverse.clone().multiply(o.matrixWorld)),
       );
       groups.set(o.material, list);
       remove.push(o);
@@ -124,11 +150,11 @@ export class Vehicle {
       envMapIntensity: 1,
     });
     this.glass = new T.MeshPhysicalMaterial({
-      color: "#9daeb1",
+      color: "#607c86",
       metalness: 0.1,
       roughness: 0.08,
       transparent: true,
-      opacity: 0.28,
+      opacity: 0.42,
       side: T.DoubleSide,
       depthWrite: false,
       envMapIntensity: 1.3,
@@ -189,17 +215,54 @@ export class Vehicle {
     const shell = new T.ExtrudeGeometry(s, {
       depth: 1.72,
       bevelEnabled: true,
-      bevelSize: 0.045,
-      bevelThickness: 0.045,
-      bevelSegments: 3,
+      bevelSize: 0.075,
+      bevelThickness: 0.075,
+      bevelSegments: 5,
       steps: 1,
       curveSegments: detailed ? 16 : 8,
     });
     shell.translate(0, 0, -0.86);
     shell.rotateY(-Math.PI / 2);
+    // Compact Brazilian hatch: rounded shoulders and tapered bumper corners.
+    const positions = shell.getAttribute("position");
+    for (let i = 0; i < positions.count; i++) {
+      const x = positions.getX(i),
+        y = positions.getY(i),
+        z = positions.getZ(i);
+      const end = Math.max(0, (Math.abs(z) - 1.48) / 0.6);
+      const shoulder = Math.max(0, (y - 0.78) / 0.35);
+      positions.setX(i, x * (1 - 0.15 * end * end - 0.035 * shoulder));
+      positions.setZ(
+        i,
+        z - Math.sign(z) * end * 0.12 * Math.pow(Math.abs(x) / 0.94, 4),
+      );
+    }
+    shell.computeVertexNormals();
     mesh(g, shell, this.paint);
-    box(g, [1.64, 0.08, 0.94], [0, 1.04, -1.34], this.paint, 0.045);
-    box(g, [1.48, 0.075, 1.2], [0, 1.68, 0.24], this.paint, 0.055);
+    coachwork(
+      g,
+      [
+        [-1.93, 0.01, 0.98, 0.005],
+        [-1.88, 0.64, 0.99, 0.035],
+        [-1.68, 0.77, 1.015, 0.065],
+        [-1.25, 0.79, 1.045, 0.07],
+        [-0.94, 0.75, 1.055, 0.04],
+        [-0.9, 0.01, 1.05, 0.005],
+      ],
+      this.paint,
+    );
+    coachwork(
+      g,
+      [
+        [-0.42, 0.01, 1.65, 0.005],
+        [-0.35, 0.68, 1.665, 0.035],
+        [-0.15, 0.71, 1.68, 0.055],
+        [0.48, 0.72, 1.68, 0.055],
+        [0.8, 0.69, 1.65, 0.03],
+        [0.87, 0.01, 1.64, 0.005],
+      ],
+      this.paint,
+    );
     // Tapered cabin with separate windscreen, backlight and side glazing.
     panel(
       g,
@@ -211,7 +274,7 @@ export class Vehicle {
     );
     panel(
       g,
-      [-0.7, 1.65, 0.82, 0.7, 1.65, 0.82, 0.8, 1.09, 1.52, -0.8, 1.09, 1.52],
+      [-0.7, 1.65, 0.82, 0.7, 1.65, 0.82, 0.76, 1.09, 1.85, -0.76, 1.09, 1.85],
       this.glass,
     );
     for (const side of [-1, 1]) {
@@ -229,7 +292,7 @@ export class Vehicle {
           0.8,
           side * 0.81,
           1.09,
-          1.47,
+          1.8,
         ],
         this.glass,
       );
@@ -259,7 +322,7 @@ export class Vehicle {
         this.paint,
       );
       pillar(
-        new T.Vector3(side * 0.81, 1.07, 1.5),
+        new T.Vector3(side * 0.78, 1.07, 1.85),
         new T.Vector3(side * 0.7, 1.65, 0.82),
         0.07,
         this.paint,
@@ -311,7 +374,15 @@ export class Vehicle {
         lamp.rotation.x = Math.PI / 2;
       }
       box(g, [0.44, 0.022, 0.035], [side * 0.6, 1.005, -2], this.head, 0.008);
-      box(g, [0.43, 0.14, 0.07], [side * 0.64, 0.97, 1.99], this.rear, 0.028);
+      const tail = box(
+        g,
+        [0.37, 0.19, 0.09],
+        [side * 0.62, 0.94, 1.97],
+        this.rear,
+        0.04,
+      );
+      tail.rotation.z = side * 0.12;
+      box(g, [0.07, 0.16, 0.28], [side * 0.79, 0.94, 1.82], this.rear, 0.03);
       box(
         g,
         [0.36, 0.045, 0.08],
@@ -335,6 +406,21 @@ export class Vehicle {
       0.006,
     );
     box(g, [1.4, 0.1, 0.14], [0, 0.36, 2], trim, 0.025);
+    // Hatch details common to compact cars used by Brazilian driving schools.
+    box(g, [1.48, 0.16, 0.16], [0, 0.47, 1.99], this.paint, 0.07);
+    box(g, [0.76, 0.13, 0.04], [0, 0.59, 2.06], trim, 0.035);
+    box(g, [0.18, 0.035, 0.04], [0, 0.93, 2.055], chrome, 0.015);
+    box(g, [1.44, 0.055, 0.15], [0, 1.65, 0.9], this.paint, 0.025);
+    box(g, [0.39, 0.018, 0.024], [0.1, 1.13, 1.8], trim, 0.007);
+    for (const side of [-1, 1]) {
+      const seam = new T.CatmullRomCurve3([
+        new T.Vector3(side * 0.735, 1.07, 1.91),
+        new T.Vector3(side * 0.755, 0.83, 2.015),
+        new T.Vector3(side * 0.69, 0.63, 2.065),
+        new T.Vector3(side * 0.48, 0.61, 2.07),
+      ]);
+      mesh(g, new T.TubeGeometry(seam, 16, 0.004, 4, false), trim);
+    }
     box(g, [1.4, 0.06, 0.1], [0, 0.34, -2.03], trim, 0.015);
     mesh(
       g,
@@ -412,7 +498,7 @@ export class Vehicle {
         const disc = mesh(
           wheel,
           new T.CylinderGeometry(0.232, 0.232, 0.15, 24),
-          chrome,
+          trim,
         );
         disc.rotation.z = Math.PI / 2;
         const hub = mesh(
@@ -432,11 +518,7 @@ export class Vehicle {
           );
           spoke.rotation.x = -a;
         }
-        batchRigid(wheel); // bake while all parent transforms are identity below
-        // batchRigid uses world transforms; restore wheel-local origin after baking.
-        wheel.children.forEach((o) => {
-          if (o instanceof T.Mesh) o.geometry.translate(-x, -0.365, -z);
-        });
+        batchRigid(wheel); // Geometry stays centered on its own axle.
       }
     this.body.add(this.interior);
     const cab = this.interior;
