@@ -18,7 +18,7 @@ node --version
 npm.cmd --version
 ```
 
-Abra PowerShell como administrador e habilite o IIS:
+Antes de habilitar o IIS, confirme que ele nao iniciara um site padrao em 80/443, pois essas portas pertencem ao Caddy dos outros projetos. Se o IIS ja estiver instalado, pule esta etapa. Caso contrario, a instalacao deve ser planejada pelo administrador para evitar disputa com o proxy existente. O comando abaixo habilita os recursos, mas nao faz essa conciliacao automaticamente:
 
 ```powershell
 Install-WindowsFeature Web-Server, Web-Static-Content, Web-Default-Doc, Web-Http-Errors, Web-Http-Logging, Web-Filtering, Web-Mgmt-Console
@@ -39,21 +39,27 @@ Se o repositorio for privado, autentique o Git quando solicitado. Nao coloque to
 
 O script instala dependencias com `npm ci`, executa testes e build e copia apenas a saida de producao. Ele nao apaga arquivos do destino e mantem assets antigos para sessoes ja abertas. Os fontes e o cerebro ficam fora da pasta publicada. A configuracao `web.config` e copiada automaticamente pelo Vite para `dist` e pelo script para o IIS.
 
-## 3. Criar o site IIS
+## 3. Criar o site IIS sem conflito de portas
 
-No PowerShell como administrador, use uma porta livre. O exemplo usa 8080 para nao substituir um site existente na porta 80:
+As configuracoes locais consultadas documentam DanxUp em 3000, DanxUpProcess em 8090, Pedai em 3100/4100 e Apache/phpMyAdmin em 8080 (SSL em 4433). Caddy usa 80/443. Essas portas nao devem ser reutilizadas pelo Drive SP. Esta lista documental nao substitui a verificacao da VPS em execucao.
+
+A primeira opcao do Drive SP e **3180**. No PowerShell como administrador, execute:
+
+```powershell
+cd C:\apps\driving-detran
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup-iis.ps1
+```
+
+O script confere listeners TCP, todos os bindings do IIS (inclusive sites parados) e reservas de portas do Windows. Tenta 3180 e, se ocupada, a proxima livre ate 3199. Confirma o bind antes de criar o site e informa a porta realmente escolhida. Nao encerra processos nem altera bindings de outros projetos. Se DriveSP ja existir na mesma pasta, preserva seus bindings e os mostra; se apontar para outra pasta, interrompe sem modifica-lo.
+
+Depois, visite o endereco informado, por exemplo `http://IP-DA-VPS:3180`. O script cria a permissao de leitura para IIS_IUSRS e a regra de firewall do Windows somente para a porta escolhida. Abra essa mesma porta TCP no painel/firewall do provedor, se houver. Para verificar novamente:
 
 ```powershell
 Import-Module WebAdministration
-New-Website -Name 'DriveSP' -Port 8080 -PhysicalPath 'C:\sites\driving-detran'
-icacls 'C:\sites\driving-detran' /grant '*S-1-5-32-568:(OI)(CI)RX' /T
-New-NetFirewallRule -DisplayName 'Drive SP HTTP 8080' -Direction Inbound -Protocol TCP -LocalPort 8080 -Action Allow
-Invoke-WebRequest http://localhost:8080/ -UseBasicParsing
+Get-WebBinding -Name DriveSP | Select-Object protocol, bindingInformation
 ```
 
-A regra concede leitura ao grupo interno IIS_IUSRS pelo SID, independente do idioma do Windows. Abra tambem TCP 8080 no painel/firewall do provedor, caso exista. Visite `http://IP-DA-VPS:8080` no seu computador. Se o site ou a regra ja existirem, ajuste o existente no Gerenciador do IIS em vez de recria-los.
-
-Para dominio e HTTPS: aponte o registro DNS A para o IP da VPS, configure o nome do host no binding do IIS, instale um certificado valido e adicione binding HTTPS na porta 443. Libere 443 no firewall do Windows e do provedor. O procedimento do certificado depende do dominio e do provedor; esses dados ainda nao foram informados. Nao sobrescreva bindings de outros sites.
+Nao inicie uma segunda instancia de Caddy nem reutilize 80/443. Se o IIS ainda nao estiver instalado, a habilitacao pode criar o site padrao na porta 80: confira com o administrador os bindings do Default Web Site antes de colocar o servico no ar, preservando o Caddy existente. Para dominio/HTTPS, integre o Drive SP ao proxy existente em uma configuracao especifica, depois de confirmar dominio e porta; isso nao foi executado nesta tarefa.
 
 ## 4. Atualizar depois das alteracoes no GitHub
 

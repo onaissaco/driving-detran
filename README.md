@@ -28,6 +28,8 @@ Depois de preparar o carro, clique em "Estou pronto. Iniciar percurso" para inic
 
 O passo a passo, incluindo IIS, firewall, atualizacao e erros comuns, esta em [Hospedagem Windows Server](cerebro-drive/03-Arquitetura/Infraestrutura/Hospedagem-Windows-Server.md).
 
+A configuracao inicial usa `scripts/setup-iis.ps1`: prefere a porta **3180** e verifica listeners, bindings e reservas na propria VPS; se necessario, seleciona outra livre ate 3199. Portas documentadas do DanxUp, DanxUpProcess e Pedai ficam excluidas. A porta efetiva aparece na saida do script.
+
 Depois da configuracao inicial, atualizar o site exige:
 
 ```powershell

@@ -32,6 +32,7 @@ Crie as pastas temáticas quando houver conteúdo relevante. Nenhum conhecimento
 - [[Projeto]]: escopo, stack e estado atual.
 - [[Analise-das-referencias-e-regras-SP]]: pesquisa e limitações.
 - [[Hospedagem-Windows-Server]]: instalação e atualização na VPS.
+- [[Portas-da-VPS]]: portas documentadas e seleção sem conflito.
 - [[Craft-Anything]]: instalação local do MCP.
 - [[Validacao-inicial]]: verificações e pendências da primeira versão.
 
