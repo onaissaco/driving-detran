@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+# Ative este hook apenas no checkout de publicacao da VPS Windows.
+repo_dir=$(git rev-parse --show-toplevel)
+if command -v powershell.exe >/dev/null 2>&1; then
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$repo_dir/scripts/deploy-windows.ps1"
+else
+  echo 'Publicacao automatica requer Windows PowerShell. Consulte o guia da VPS.' >&2
+  exit 1
+fi

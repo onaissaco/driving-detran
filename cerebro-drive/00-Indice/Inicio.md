@@ -27,4 +27,12 @@ Este vault é o destino autorizado para os registros persistentes de contexto e 
 
 Crie as pastas temáticas quando houver conteúdo relevante. Nenhum conhecimento técnico do projeto foi inferido nesta configuração inicial.
 
+## Notas disponíveis
+
+- [[Projeto]]: escopo, stack e estado atual.
+- [[Analise-das-referencias-e-regras-SP]]: pesquisa e limitações.
+- [[Hospedagem-Windows-Server]]: instalação e atualização na VPS.
+- [[Craft-Anything]]: instalação local do MCP.
+- [[Validacao-inicial]]: verificações e pendências da primeira versão.
+
 Assinatura: Codex

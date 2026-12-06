@@ -1,0 +1,4090 @@
+{
+  "id": "ev_bfde29c9f16bea31e02eae6aaa01f3f5400e1b23c967201bd4fc3f7ed3be308f",
+  "subject": {
+    "kind": "website",
+    "name": "about:blank"
+  },
+  "operation": "web_walkthrough_record",
+  "params": {
+    "action_count": 1,
+    "endpoint": "http://127.0.0.1:53222",
+    "launched": true,
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "aborted": null,
+    "action_count": 1,
+    "browser": {
+      "cleanup": "closed",
+      "product": "Chrome/158.0.8127.108",
+      "started_by": "craft-anything"
+    },
+    "environment": {
+      "requested": {
+        "bypass_service_workers": true,
+        "color_scheme": "light",
+        "device_scale_factor": 1.0,
+        "height": 720,
+        "locale": "en-US",
+        "reduced_motion": true,
+        "timezone": "UTC",
+        "width": 1280
+      },
+      "settings": {
+        "locale": "applied",
+        "media": "applied",
+        "service_workers": "applied",
+        "timezone": "applied",
+        "viewport": "applied"
+      }
+    },
+    "events": {
+      "dropped": 0,
+      "families": [
+        "console"
+      ],
+      "items": [],
+      "unavailable": []
+    },
+    "final_artifacts": {
+      "accessibility": {
+        "nodes": [
+          {
+            "name": "Driving School 3D: Learn to Drive Game | AnonArcade",
+            "role": "RootWebArea"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "main"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Back to game",
+            "role": "button"
+          },
+          {
+            "name": "",
+            "role": "banner"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "list"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "🚗 Driving School 3D",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "🔄 New Round",
+            "role": "button"
+          },
+          {
+            "name": "⛶ Full Screen",
+            "role": "button"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "How to play",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "list"
+          },
+          {
+            "name": "Play next",
+            "role": "navigation"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Learn to drive in ten lessons",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Rules of the road in the test town",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "The driving test",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Points, faults and stars",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Why a driving school game is useful",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Frequently asked questions",
+            "role": "heading"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": "",
+            "role": "group"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "You might also like",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "contentinfo"
+          },
+          {
+            "name": "Back to game",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "AnonArcade AnonArcade AnonArcade",
+            "role": "link"
+          },
+          {
+            "name": "Main",
+            "role": "navigation"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "🚗 Driving School 3D",
+            "role": "StaticText"
+          },
+          {
+            "name": "Ten lessons, one talking instructor, then your test.",
+            "role": "StaticText"
+          },
+          {
+            "name": "🔄 New Round",
+            "role": "StaticText"
+          },
+          {
+            "name": "⛶ Full Screen",
+            "role": "StaticText"
+          },
+          {
+            "name": "✅ Lessons passed: 0/10",
+            "role": "StaticText"
+          },
+          {
+            "name": "⭐ Stars: 0",
+            "role": "StaticText"
+          },
+          {
+            "name": "🎓 Test: not taken",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "🚗 Choose your car",
+            "role": "heading"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Learner Hatch Selected",
+            "role": "button"
+          },
+          {
+            "name": "Family Sedan 🔒 5 ⭐",
+            "role": "button"
+          },
+          {
+            "name": "City SUV 🔒 12 ⭐",
+            "role": "button"
+          },
+          {
+            "name": "Graduation Coupe 🔒 20 ⭐",
+            "role": "button"
+          },
+          {
+            "name": "📋 Lessons ⭐ 0 stars",
+            "role": "heading"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "🚦 1. Moving Off Pull away gently and stop in each box.",
+            "role": "button"
+          },
+          {
+            "name": "🔀 2. Slalom Steer through each pair of cones.",
+            "role": "button"
+          },
+          {
+            "name": "⬇️ 3. Straight Reverse Hold S to reverse between the cones.",
+            "role": "button"
+          },
+          {
+            "name": "🅿️ 4. Bay Parking Reverse into the green bay.",
+            "role": "button"
+          },
+          {
+            "name": "↔️ 5. Parallel Parking Drive past the gap, then reverse in.",
+            "role": "button"
+          },
+          {
+            "name": "↩️ 6. Three-Point Turn Turn round in the dead end.",
+            "role": "button"
+          },
+          {
+            "name": "🛑 7. Stop Signs 🔒 Pass lesson 6 first",
+            "role": "button"
+          },
+          {
+            "name": "🚥 8. Traffic Lights 🔒 Pass lesson 7 first",
+            "role": "button"
+          },
+          {
+            "name": "🏫 9. Speed Limits 🔒 Pass lesson 8 first",
+            "role": "button"
+          },
+          {
+            "name": "🎓 10. The Driving Test 🔒 Pass lesson 9 first",
+            "role": "button"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "How to play",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "Play next",
+            "role": "heading"
+          },
+          {
+            "name": "",
+            "role": "list"
+          },
+          {
+            "name": "Learn to drive in ten lessons",
+            "role": "StaticText"
+          },
+          {
+            "name": "Driving School 3D is a free driving game that teaches the real basics of driving a car, one step at a time. You have your own instructor, who explains every task in a few simple words, both on the screen and out loud, and a little learner car with L plates. Start by pulling away and stopping in a box, and finish by taking a full driving test through town.",
+            "role": "StaticText"
+          },
+          {
+            "name": "The first six lessons take place on a big practice pad, safely away from the roads. Drive forward and stop smoothly in two boxes. Weave through a slalom of cones. Reverse in a straight line between two rows of cones. Back into a parking bay between other cars. Parallel park beside the kerb, between two parked cars. Then turn the car round in a narrow dead end with a three-point turn.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Rules of the road in the test town",
+            "role": "StaticText"
+          },
+          {
+            "name": "The last four lessons take place in a small town with houses, pavements, junctions, a stop sign and a set of traffic lights. Traffic drives on the right, as in the United States. In the Stop Signs lesson you must come to a complete stop at the white line before turning. In Traffic Lights the signal is red when you arrive, so you wait at the line for green. The Speed Limits lesson has a school zone where the limit drops from 25 to 15 miles per hour, and your speedometer shows the limit.",
+            "role": "StaticText"
+          },
+          {
+            "name": "In town you also need to use your indicators. Press Q to signal left or E to signal right before each turn. Just like in a real car, the indicator ticks, flashes on the dashboard and switches itself off after the turn. Forgetting to signal costs points.",
+            "role": "StaticText"
+          },
+          {
+            "name": "The driving test",
+            "role": "StaticText"
+          },
+          {
+            "name": "The final lesson is the driving test: one long route through town that puts everything together. Right turns and left turns, a straight run through a junction, the traffic lights, the stop sign, and finally pulling up neatly in a box. The examiner is watching everything: your speed, your lane position, your signals, and whether you stop where you should.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Points, faults and stars",
+            "role": "StaticText"
+          },
+          {
+            "name": "Every lesson starts with 100 points. Hitting a cone, a kerb or a parked car costs 10. Speeding costs 3 for every second over the limit, drifting onto the wrong side of the road or off the road costs 5, and missing a signal costs 10. Rolling through a stop sign costs 20, and going through a red light costs 25. Score 70 or more to pass. Score 85 for two stars and 95 for three. At the end of each lesson you see a list of every fault, so you know what to work on.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Stars unlock more cars to learn in: the Learner Hatch, a Family Sedan, a City SUV and, for the best drivers, a Graduation Coupe.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Why a driving school game is useful",
+            "role": "StaticText"
+          },
+          {
+            "name": "Driving games are fun, but this one also teaches good habits: look where you are going, plan ahead, slow down early, signal before you turn and always stop at stop signs and red lights. The parking lessons are great practice at judging space and at steering while reversing, which even experienced drivers find tricky.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Driving School 3D is free, needs no download or account, and keeps your progress only in your own browser. The instructor's voice uses your browser's built-in speech, and the mute button turns it off. See the ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Parents & Safety page",
+            "role": "link"
+          },
+          {
+            "name": " for details. For more driving, try ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Parking Pro 3D",
+            "role": "link"
+          },
+          {
+            "name": ", ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Car Driving Simulator 3D",
+            "role": "link"
+          },
+          {
+            "name": ", ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Scenic Drive",
+            "role": "link"
+          },
+          {
+            "name": ", or the rest of our ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Car Games",
+            "role": "link"
+          },
+          {
+            "name": ".",
+            "role": "StaticText"
+          },
+          {
+            "name": "Frequently asked questions",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Is Driving School 3D free? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "What do I learn in the lessons? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "How do I use the indicators? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "How do I pass a lesson? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Which side of the road do cars drive on? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Does the instructor really talk? +",
+            "role": "DisclosureTriangle"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "You might also like",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Footer",
+            "role": "navigation"
+          },
+          {
+            "name": "Browse by category",
+            "role": "navigation"
+          },
+          {
+            "name": "",
+            "role": "paragraph"
+          },
+          {
+            "name": "Back to game",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Home",
+            "role": "link"
+          },
+          {
+            "name": "Categories",
+            "role": "link"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "link"
+          },
+          {
+            "name": "Search and browse games",
+            "role": "link"
+          },
+          {
+            "name": "Home",
+            "role": "link"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Car Games",
+            "role": "link"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Driving School 3D",
+            "role": "StaticText"
+          },
+          {
+            "name": "🚗 Driving School 3D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Ten lessons, one talking instructor, then your test.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔄 New Round",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "⛶ Full Screen",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "✅ Lessons passed: 0/10",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "⭐ Stars: 0",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🎓 Test: not taken",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🚗 Choose your car",
+            "role": "StaticText"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Learner Hatch",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Family Sedan",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "City SUV",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Graduation Coupe",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "📋 Lessons",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "1. Moving Off",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "2. Slalom",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "3. Straight Reverse",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "4. Bay Parking",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "5. Parallel Parking",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "6. Three-Point Turn",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "7. Stop Signs",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "8. Traffic Lights",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "9. Speed Limits",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "10. The Driving Test",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "strong"
+          },
+          {
+            "name": " ",
+            "role": "StaticText"
+          },
+          {
+            "name": "W",
+            "role": "StaticText"
+          },
+          {
+            "name": "/",
+            "role": "StaticText"
+          },
+          {
+            "name": "↑",
+            "role": "StaticText"
+          },
+          {
+            "name": " gas · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "S",
+            "role": "StaticText"
+          },
+          {
+            "name": "/",
+            "role": "StaticText"
+          },
+          {
+            "name": "↓",
+            "role": "StaticText"
+          },
+          {
+            "name": " brake (hold at a stop to reverse) · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "A",
+            "role": "StaticText"
+          },
+          {
+            "name": "D",
+            "role": "StaticText"
+          },
+          {
+            "name": " or ",
+            "role": "StaticText"
+          },
+          {
+            "name": "←",
+            "role": "StaticText"
+          },
+          {
+            "name": "→",
+            "role": "StaticText"
+          },
+          {
+            "name": " steer · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Q",
+            "role": "StaticText"
+          },
+          {
+            "name": "/",
+            "role": "StaticText"
+          },
+          {
+            "name": "E",
+            "role": "StaticText"
+          },
+          {
+            "name": " indicators · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "Space",
+            "role": "StaticText"
+          },
+          {
+            "name": " handbrake · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "C",
+            "role": "StaticText"
+          },
+          {
+            "name": " camera · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "H",
+            "role": "StaticText"
+          },
+          {
+            "name": " horn · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "R",
+            "role": "StaticText"
+          },
+          {
+            "name": " restart · ",
+            "role": "StaticText"
+          },
+          {
+            "name": "P",
+            "role": "StaticText"
+          },
+          {
+            "name": " pause. Each lesson starts at 100 points: pass with 70.",
+            "role": "StaticText"
+          },
+          {
+            "name": "How to play",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Choose a car, then pick a lesson. The six practice-pad lessons are open straight away; the town lessons open one by one.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Listen to the instructor and follow the instruction at the bottom of the screen. A green arrow points to the next gate or box.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Drive with W or the up arrow and brake with S or the down arrow. Hold the brake when stopped to reverse. Steer with A and D or the left and right arrows.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "To finish a task in a box, stop fully inside it, facing the right way, and hold still until the bar fills.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Use the indicators before every turn in town: Q for left and E for right. They switch off by themselves after the turn.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Stop completely at stop signs, wait for green at traffic lights, keep to the right-hand lane and watch the speed limit.",
+            "role": "StaticText"
+          },
+          {
+            "name": "• ",
+            "role": "ListMarker"
+          },
+          {
+            "name": "Each lesson starts with 100 points and mistakes cost points. You pass with 70. Press C to change the camera, R to restart and P to pause.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Play next",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "",
+            "role": "listitem"
+          },
+          {
+            "name": "Learn to drive in ten lessons",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Driving School 3D is a free driving game that teaches the real basics of driving a car, one step at a ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "time. You have your own instructor, who explains every task in a few simple words, both on the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "screen and out loud, and a little learner car with L plates. Start by pulling away and stopping in a box, ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "and finish by taking a full driving test through town.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "The first six lessons take place on a big practice pad, safely away from the roads. Drive forward and ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "stop smoothly in two boxes. Weave through a slalom of cones. Reverse in a straight line between two ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "rows of cones. Back into a parking bay between other cars. Parallel park beside the kerb, between ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "two parked cars. Then turn the car round in a narrow dead end with a three-point turn.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Rules of the road in the test town",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "The last four lessons take place in a small town with houses, pavements, junctions, a stop sign and a ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "set of traffic lights. Traffic drives on the right, as in the United States. In the Stop Signs lesson you ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "must come to a complete stop at the white line before turning. In Traffic Lights the signal is red when ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "you arrive, so you wait at the line for green. The Speed Limits lesson has a school zone where the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "limit drops from 25 to 15 miles per hour, and your speedometer shows the limit.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "In town you also need to use your indicators. Press Q to signal left or E to signal right before each ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "turn. Just like in a real car, the indicator ticks, flashes on the dashboard and switches itself off after ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "the turn. Forgetting to signal costs points.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "The driving test",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "The final lesson is the driving test: one long route through town that puts everything together. Right ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "turns and left turns, a straight run through a junction, the traffic lights, the stop sign, and finally ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "pulling up neatly in a box. The examiner is watching everything: your speed, your lane position, your ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "signals, and whether you stop where you should.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Points, faults and stars",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Every lesson starts with 100 points. Hitting a cone, a kerb or a parked car costs 10. Speeding costs 3 ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "for every second over the limit, drifting onto the wrong side of the road or off the road costs 5, and ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "missing a signal costs 10. Rolling through a stop sign costs 20, and going through a red light costs ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "25. Score 70 or more to pass. Score 85 for two stars and 95 for three. At the end of each lesson you ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "see a list of every fault, so you know what to work on.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Stars unlock more cars to learn in: the Learner Hatch, a Family Sedan, a City SUV and, for the best ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "drivers, a Graduation Coupe.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Why a driving school game is useful",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Driving games are fun, but this one also teaches good habits: look where you are going, plan ahead, ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "slow down early, signal before you turn and always stop at stop signs and red lights. The parking ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "lessons are great practice at judging space and at steering while reversing, which even experienced ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "drivers find tricky.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Driving School 3D is free, needs no download or account, and keeps your progress only in your own ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "browser. The instructor's voice uses your browser's built-in speech, and the mute button turns it off. ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "See the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parents & Safety page",
+            "role": "StaticText"
+          },
+          {
+            "name": " for details. For more driving, try ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parking Pro 3D",
+            "role": "StaticText"
+          },
+          {
+            "name": ", ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Driving Simulator 3D",
+            "role": "StaticText"
+          },
+          {
+            "name": ", ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Scenic Drive",
+            "role": "StaticText"
+          },
+          {
+            "name": ", or the rest of our ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Games",
+            "role": "StaticText"
+          },
+          {
+            "name": ".",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Frequently asked questions",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Is Driving School 3D free?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "What do I learn in the lessons?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "How do I use the indicators?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "How do I pass a lesson?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Which side of the road do cars drive on?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "Does the instructor really talk?",
+            "role": "StaticText"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "You might also like",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade: best browser games for curious kids.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Home",
+            "role": "link"
+          },
+          {
+            "name": "All Categories",
+            "role": "link"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "link"
+          },
+          {
+            "name": "Puzzle Games",
+            "role": "link"
+          },
+          {
+            "name": "Arcade Games",
+            "role": "link"
+          },
+          {
+            "name": "Idle & Clicker Games",
+            "role": "link"
+          },
+          {
+            "name": "Word Games",
+            "role": "link"
+          },
+          {
+            "name": "Sandbox Games",
+            "role": "link"
+          },
+          {
+            "name": "Racing Games",
+            "role": "link"
+          },
+          {
+            "name": "Calm & Low-Pressure Games",
+            "role": "link"
+          },
+          {
+            "name": "Kids Board Games",
+            "role": "link"
+          },
+          {
+            "name": "Car Games",
+            "role": "link"
+          },
+          {
+            "name": "Math Games",
+            "role": "link"
+          },
+          {
+            "name": "Kindergarten & Preschool",
+            "role": "link"
+          },
+          {
+            "name": "Typing Games",
+            "role": "link"
+          },
+          {
+            "name": "Memory Games",
+            "role": "link"
+          },
+          {
+            "name": "Brain & Trivia",
+            "role": "link"
+          },
+          {
+            "name": "Flight Simulator Games",
+            "role": "link"
+          },
+          {
+            "name": "Train Games",
+            "role": "link"
+          },
+          {
+            "name": "Simulation Games",
+            "role": "link"
+          },
+          {
+            "name": "Bike Games",
+            "role": "link"
+          },
+          {
+            "name": "Boat Games",
+            "role": "link"
+          },
+          {
+            "name": "Fishing Games",
+            "role": "link"
+          },
+          {
+            "name": "Ski Games",
+            "role": "link"
+          },
+          {
+            "name": "Helicopter Games",
+            "role": "link"
+          },
+          {
+            "name": "Bus Games",
+            "role": "link"
+          },
+          {
+            "name": "Truck Games",
+            "role": "link"
+          },
+          {
+            "name": "Tank Games",
+            "role": "link"
+          },
+          {
+            "name": "Bubble Shooter Games",
+            "role": "link"
+          },
+          {
+            "name": "Virtual Pet Games",
+            "role": "link"
+          },
+          {
+            "name": "Block Games",
+            "role": "link"
+          },
+          {
+            "name": "Sports Games",
+            "role": "link"
+          },
+          {
+            "name": "Cooking Games",
+            "role": "link"
+          },
+          {
+            "name": "Platformer Games",
+            "role": "link"
+          },
+          {
+            "name": "Snake Games",
+            "role": "link"
+          },
+          {
+            "name": "Classic Board Games",
+            "role": "link"
+          },
+          {
+            "name": "Classic Arcade Games",
+            "role": "link"
+          },
+          {
+            "name": "Coloring Games",
+            "role": "link"
+          },
+          {
+            "name": "Watermelon Games",
+            "role": "link"
+          },
+          {
+            "name": "No accounts, no chat with strangers, no sneaky data collection. Just games.",
+            "role": "StaticText"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "StaticText"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "StaticText"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Home",
+            "role": "StaticText"
+          },
+          {
+            "name": "Categories",
+            "role": "StaticText"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "StaticText"
+          },
+          {
+            "name": "Home",
+            "role": "StaticText"
+          },
+          {
+            "name": "›",
+            "role": "StaticText"
+          },
+          {
+            "name": "›",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "›",
+            "role": "StaticText"
+          },
+          {
+            "name": "›",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Driving School 3D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🚗 Choose your car",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Learner Hatch",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Selected",
+            "role": "StaticText"
+          },
+          {
+            "name": "Family Sedan",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 5 ⭐",
+            "role": "StaticText"
+          },
+          {
+            "name": "City SUV",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 12 ⭐",
+            "role": "StaticText"
+          },
+          {
+            "name": "Graduation ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Coupe",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 20 ⭐",
+            "role": "StaticText"
+          },
+          {
+            "name": "📋 Lessons",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "⭐ 0 stars",
+            "role": "StaticText"
+          },
+          {
+            "name": "🚦",
+            "role": "StaticText"
+          },
+          {
+            "name": "1. Moving Off",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Pull away gently and stop in each box.",
+            "role": "StaticText"
+          },
+          {
+            "name": "🔀",
+            "role": "StaticText"
+          },
+          {
+            "name": "2. Slalom",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Steer through each pair of cones.",
+            "role": "StaticText"
+          },
+          {
+            "name": "⬇️",
+            "role": "StaticText"
+          },
+          {
+            "name": "3. Straight Reverse",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Hold S to reverse between the cones.",
+            "role": "StaticText"
+          },
+          {
+            "name": "🅿️",
+            "role": "StaticText"
+          },
+          {
+            "name": "4. Bay Parking",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Reverse into the green bay.",
+            "role": "StaticText"
+          },
+          {
+            "name": "↔️",
+            "role": "StaticText"
+          },
+          {
+            "name": "5. Parallel Parking",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Drive past the gap, then reverse in.",
+            "role": "StaticText"
+          },
+          {
+            "name": "↩️",
+            "role": "StaticText"
+          },
+          {
+            "name": "6. Three-Point Turn",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Turn round in the dead end.",
+            "role": "StaticText"
+          },
+          {
+            "name": "🛑",
+            "role": "StaticText"
+          },
+          {
+            "name": "7. Stop Signs",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 6 first",
+            "role": "StaticText"
+          },
+          {
+            "name": "🚥",
+            "role": "StaticText"
+          },
+          {
+            "name": "8. Traffic Lights",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 7 first",
+            "role": "StaticText"
+          },
+          {
+            "name": "🏫",
+            "role": "StaticText"
+          },
+          {
+            "name": "9. Speed Limits",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 8 first",
+            "role": "StaticText"
+          },
+          {
+            "name": "🎓",
+            "role": "StaticText"
+          },
+          {
+            "name": "10. The Driving Test",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 9 first",
+            "role": "StaticText"
+          },
+          {
+            "name": "Controls:",
+            "role": "StaticText"
+          },
+          {
+            "name": " ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "W",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "/",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "↑",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " gas · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "S",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "/",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "↓",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " brake (hold at a stop to reverse) · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "A",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " or ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "←",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "→",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " steer · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Q",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "/",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "E",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " indicators · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Space",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "handbrake · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "C",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " camera · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "H",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " horn · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "R",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " restart · ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "P",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": " pause. Each lesson starts at 100 points: pass with 70.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Choose a car, then pick a lesson. The six ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "practice-pad lessons are open straight ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "away; the town lessons open one by one.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Listen to the instructor and follow the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "instruction at the bottom of the screen. A ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "green arrow points to the next gate or box.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Drive with W or the up arrow and brake ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "with S or the down arrow. Hold the brake ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "when stopped to reverse. Steer with A and ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "D or the left and right arrows.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "To finish a task in a box, stop fully inside it, ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "facing the right way, and hold still until the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "bar fills.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Use the indicators before every turn in ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "town: Q for left and E for right. They switch ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "off by themselves after the turn.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Stop completely at stop signs, wait for ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "green at traffic lights, keep to the right-",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "hand lane and watch the speed limit.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "Each lesson starts with 100 points and ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "mistakes cost points. You pass with 70. ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Press C to change the camera, R to restart ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "and P to pause.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Play next",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Big Rig Cargo Couple up, haul it, back it onto the dock.",
+            "role": "link"
+          },
+          {
+            "name": "Parking Pro 3D Bays, reverse, parallel: park it perfectly.",
+            "role": "link"
+          },
+          {
+            "name": "Scenic Drive An endless calm drive. No traffic, no timer.",
+            "role": "link"
+          },
+          {
+            "name": "City Drive Free-roam an open city, day and night, with 8 GPS-guided delivery missions.",
+            "role": "link"
+          },
+          {
+            "name": "Haul It Truck delivery career with tight parking, trailers, and route upgrades.",
+            "role": "link"
+          },
+          {
+            "name": "Flying Car City Drive it like a car. Fly it over the rooftops.",
+            "role": "link"
+          },
+          {
+            "name": "Car Wash & Detailing Foam, scrub, polish and shine every car.",
+            "role": "link"
+          },
+          {
+            "name": "Dragon Hatchery Hatch an egg and raise your own dragon from Hatchling to Elder Dragon.",
+            "role": "link"
+          },
+          {
+            "name": "Parents & Safety page",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parking Pro 3D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Driving ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Simulator 3D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Scenic Drive",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Is Driving School 3D free?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "What do I learn in the lessons?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "How do I use the indicators?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "How do I pass a lesson?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Which side of the road do cars drive on?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Does the instructor really talk?",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "StaticText"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade: best browser games for curious kids.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Home",
+            "role": "StaticText"
+          },
+          {
+            "name": "All Categories",
+            "role": "StaticText"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "StaticText"
+          },
+          {
+            "name": "Puzzle Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Arcade Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Idle & Clicker Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Word Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Sandbox Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Racing Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Calm & Low-Pressure Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Kids Board Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Car Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Math Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Kindergarten & Preschool",
+            "role": "StaticText"
+          },
+          {
+            "name": "Typing Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Memory Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Brain & Trivia",
+            "role": "StaticText"
+          },
+          {
+            "name": "Flight Simulator Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Train Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Simulation Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Bike Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Boat Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Fishing Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Ski Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Helicopter Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Bus Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Truck Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Tank Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Bubble Shooter Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Virtual Pet Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Block Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Sports Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Cooking Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Platformer Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Snake Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Classic Board Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Classic Arcade Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Coloring Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "Watermelon Games",
+            "role": "StaticText"
+          },
+          {
+            "name": "No accounts, no chat with strangers, no sneaky data collection. Just games.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "AnonArcade",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Home",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Categories",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Home",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "›",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "›",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Selected",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 5 ⭐",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 12 ⭐",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 20 ⭐",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "⭐ 0 stars",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🚦",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Pull away gently and stop in ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "each box.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔀",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Steer through each pair of ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "cones.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "⬇️",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Hold S to reverse between the ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "cones.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🅿️",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Reverse into the green bay.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "↔️",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Drive past the gap, then ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "reverse in.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "↩️",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Turn round in the dead end.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🛑",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 6 first",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🚥",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 7 first",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🏫",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 8 first",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🎓",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "🔒 Pass lesson 9 first",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Controls:",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": null,
+            "role": "none"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "",
+            "role": "generic"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "+",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Home",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "All Categories",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parents & Safety",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Puzzle Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Arcade Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Idle & Clicker Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Word Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Sandbox Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Racing Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Calm & Low-Pressure Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Kids Board Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Math Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Kindergarten & Preschool",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Typing Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Memory Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Brain & Trivia",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Flight Simulator Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Train Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Simulation Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Bike Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Boat Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Fishing Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Ski Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Helicopter Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Bus Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Truck Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Tank Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Bubble Shooter Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Virtual Pet Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Block Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Sports Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Cooking Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Platformer Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Snake Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Classic Board Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Classic Arcade Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Coloring Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Watermelon Games",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Big Rig Cargo",
+            "role": "StaticText"
+          },
+          {
+            "name": "Couple up, haul it, back it onto the dock.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Parking Pro 3D",
+            "role": "StaticText"
+          },
+          {
+            "name": "Bays, reverse, parallel: park it perfectly.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Scenic Drive",
+            "role": "StaticText"
+          },
+          {
+            "name": "An endless calm drive. No traffic, no timer.",
+            "role": "StaticText"
+          },
+          {
+            "name": "City Drive",
+            "role": "StaticText"
+          },
+          {
+            "name": "Free-roam an open city, day and night, with 8 GPS-guided delivery missions.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Haul It",
+            "role": "StaticText"
+          },
+          {
+            "name": "Truck delivery career with tight parking, trailers, and route upgrades.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Flying Car City",
+            "role": "StaticText"
+          },
+          {
+            "name": "Drive it like a car. Fly it over the rooftops.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Car Wash & Detailing",
+            "role": "StaticText"
+          },
+          {
+            "name": "Foam, scrub, polish and shine every car.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Dragon Hatchery",
+            "role": "StaticText"
+          },
+          {
+            "name": "Hatch an egg and raise your own dragon from Hatchling to Elder Dragon.",
+            "role": "StaticText"
+          },
+          {
+            "name": "Big Rig Cargo",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Couple up, haul it, back it onto the dock.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Couple up, haul it, back it onto th",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Parking Pro 3D",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Bays, reverse, parallel: park it perfectly.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Bays, reverse, parallel: park it perf",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Scenic Drive",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "An endless calm drive. No traffic, no timer.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "An endless calm drive. No traffic, ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "City Drive",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Free-roam an open city, day and night, with 8 GPS-guided delivery missions.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Free-roam an open city, day and ",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Haul It",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Truck delivery career with tight parking, trailers, and route upgrades.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Truck delivery career with tight p",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Flying Car City",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Drive it like a car. Fly it over the rooftops.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Drive it like a car. Fly it over the r",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Car Wash & Detailing",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Foam, scrub, polish and shine every car.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Foam, scrub, polish and shine ev",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Dragon Hatchery",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Hatch an egg and raise your own dragon from Hatchling to Elder Dragon.",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "Hatch an egg and raise your own",
+            "role": "InlineTextBox"
+          },
+          {
+            "name": "…",
+            "role": "InlineTextBox"
+          }
+        ]
+      }
+    },
+    "keep_bodies": {
+      "header_values": false,
+      "request_body": false,
+      "response_body": false
+    },
+    "network": {
+      "request_count": 20,
+      "requests": [
+        {
+          "initiator": "other",
+          "method": "GET",
+          "mime_type": "text/html",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "alt-svc": {
+                "value_length": 19
+              },
+              "content-encoding": "br",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/html",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 7
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              },
+              "x-hcdn-upstream-rt": {
+                "value_length": 5
+              }
+            }
+          },
+          "status": 200,
+          "type": "Document",
+          "url": "https://anonarcade.com/car-games/driving-school-3d"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "access-control-allow-credentials": {
+                "value_length": 4
+              },
+              "access-control-allow-headers": {
+                "value_length": 13
+              },
+              "access-control-allow-origin": {
+                "value_length": 1
+              },
+              "alt-svc": {
+                "value_length": 46
+              },
+              "cache-control": "private, max-age=900",
+              "content-encoding": "zstd",
+              "content-length": "183210",
+              "content-type": "application/javascript; charset=UTF-8",
+              "cross-origin-resource-policy": "cross-origin",
+              "date": {
+                "value_length": 29
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "server": {
+                "value_length": 18
+              },
+              "strict-transport-security": "max-age=31536000; includeSubDomains",
+              "vary": {
+                "value_length": 15
+              },
+              "x-xss-protection": {
+                "value_length": 1
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-8SVWP4RF14"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "4059",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/assets/css/site.css?v=20"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1298",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/games/game-page.css?v=9"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1269",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/math-games/_shared/arcade-kit.css?v=2"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "2524",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/simulation-games/_shared/sim3d.css?v=1"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1209",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/car-games/_shared/car-kit.css?v=1"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1028",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 34
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/car-games/driving-school-3d/style.css?v=1"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "85144",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/assets/vendor/three-r186/three.module.min.js"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "97753",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/assets/vendor/three-r186/three.core.js"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "text/css",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1702",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "text/css",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Stylesheet",
+          "url": "https://anonarcade.com/assets/css/game-template.css?v=2"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "4256",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/assets/js/site.js?v=37"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "4117",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/games/game-page.js?v=9"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "7352",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/math-games/_shared/arcade-kit.js?v=2"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "12165",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/car-games/driving-school-3d/game.js?v=1"
+        },
+        {
+          "initiator": "parser",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "1755",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/assets/js/game-template.js?v=1"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "12439",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 35
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/simulation-games/_shared/sim3d.js"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "mime_type": "application/x-javascript",
+          "response_headers": {
+            "credentials_present": [],
+            "kept": {
+              "accept-ranges": {
+                "value_length": 5
+              },
+              "age": {
+                "value_length": 6
+              },
+              "alt-svc": {
+                "value_length": 19
+              },
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "content-length": "21276",
+              "content-security-policy": "upgrade-insecure-requests",
+              "content-type": "application/x-javascript",
+              "date": {
+                "value_length": 29
+              },
+              "etag": {
+                "value_length": 36
+              },
+              "expires": {
+                "value_length": 29
+              },
+              "last-modified": {
+                "value_length": 29
+              },
+              "panel": {
+                "value_length": 6
+              },
+              "platform": {
+                "value_length": 9
+              },
+              "server": {
+                "value_length": 4
+              },
+              "vary": {
+                "value_length": 15
+              },
+              "x-content-type-options": "nosniff",
+              "x-hcdn-cache-status": {
+                "value_length": 3
+              },
+              "x-hcdn-request-id": {
+                "value_length": 42
+              }
+            }
+          },
+          "status": 200,
+          "type": "Script",
+          "url": "https://anonarcade.com/car-games/_shared/car-kit.js"
+        },
+        {
+          "initiator": "script",
+          "method": "GET",
+          "type": "Fetch",
+          "url": "https://anonarcade.com/data/games.json"
+        },
+        {
+          "initiator": "script",
+          "method": "POST",
+          "type": "Fetch",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-8SVWP4RF14&gtm=45je6c21v9262032765za208zd9262032765xf1&_p=1796580468030&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=115749436.1796580469&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=800x600&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.108%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.108&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=pt-br&_s=1&tag_exp=115938466~115938469~120213116~120385423~124324574~124324582&sid=1796580468&sct=1&seg=0&dl=https%3A%2F%2Fanonarcade.com%2Fcar-games%2Fdriving-school-3d%2F&dt=Driving%20School%203D%3A%20Learn%20to%20Drive%20Game%20%7C%20AnonArcade&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=3299"
+        }
+      ]
+    },
+    "secret_redactions": 0,
+    "secrets_hidden": 0,
+    "start_url": "about:blank",
+    "starting_storage": {
+      "cookies_set": [],
+      "failed": [],
+      "storage_entries_set": 0
+    },
+    "steps": [
+      {
+        "action": "goto",
+        "index": 0,
+        "status": "ok",
+        "step_id": null,
+        "url": "https://anonarcade.com/car-games/driving-school-3d/"
+      }
+    ]
+  },
+  "summary": "Ran 1 of 1 scripted step(s) on about:blank.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "controlled_run",
+      "message": "This is one controlled run of scripted steps; different steps or timing would show different behaviour."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Request/response bodies are reduced to outlines, cookies and auth headers are dropped, and declared secrets are redacted in every encoding."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "about:blank"
+    }
+  ],
+  "links": []
+}
