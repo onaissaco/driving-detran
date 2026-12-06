@@ -1113,7 +1113,7 @@ kbd {
   .topbar nav {
     gap: 1px;
   }
-  .topbar nav .icon-button:nth-child(4) {
+  .topbar nav .icon-button[aria-label="Tela cheia"] {
     display: none;
   }
   .pause-button {
@@ -1446,4 +1446,262 @@ kbd {
   .map-card {
     bottom: 285px;
   }
+}
+.render-status {
+  position: absolute;
+  bottom: 220px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #152c2be8;
+  color: #e5eae2;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 12px;
+  z-index: 6;
+  pointer-events: none;
+}
+.rear-mirror {
+  position: absolute;
+  right: 24px;
+  top: 205px;
+  width: 220px;
+  height: 76px;
+  border: 5px solid #283032;
+  border-radius: 10px;
+  box-shadow: 0 3px 14px #0007;
+  pointer-events: none;
+  z-index: 2;
+}
+.rear-mirror span {
+  position: absolute;
+  top: -19px;
+  right: 0;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+  color: #eef4e5;
+  text-shadow: 0 1px 3px #000;
+}
+.graphics-panel {
+  width: 690px;
+}
+.graphics-panel select {
+  display: block;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #cbd5c5;
+  background: #f5f7ef;
+  color: #29483e;
+  border-radius: 6px;
+  margin-top: 7px;
+  font-size: 13px;
+}
+.graphics-preset {
+  font-size: 13px;
+  font-weight: 600;
+  display: block;
+  margin: 20px 0;
+}
+.graphics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.graphics-grid label {
+  font-size: 12px;
+  color: #4d6657;
+}
+.graphics-grid b {
+  float: right;
+  color: #73866c;
+  font-size: 11px;
+}
+.graphics-grid input {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  accent-color: #355b45;
+}
+.graphics-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 24px;
+}
+.graphics-checks label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #4d6657;
+}
+.graphics-checks input {
+  accent-color: #355b45;
+}
+.graphics-panel {
+  z-index: 1;
+}
+.panel-overlay:has(.graphics-panel) {
+  z-index: 30;
+}
+.diagnostics {
+  position: absolute;
+  right: 24px;
+  top: 92px;
+  width: 280px;
+  background: #101c20ef;
+  color: #c5d2ca;
+  z-index: 26;
+  border: 1px solid #63857866;
+  padding: 16px;
+  border-radius: 10px;
+  font: 11px/1.5 monospace;
+  max-height: calc(100% - 120px);
+  overflow: auto;
+  box-shadow: 0 10px 40px #0004;
+}
+.diagnostics header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font:
+    500 12px "DM Sans Variable",
+    sans-serif;
+}
+.diagnostics button {
+  background: none;
+  color: #d4e5dc;
+  font-size: 21px;
+}
+.perf-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+}
+.perf-main > b {
+  font:
+    500 40px "Manrope Variable",
+    sans-serif;
+  color: #b4d59b;
+}
+.perf-main small {
+  display: block;
+  font-size: 9px;
+  color: #799b88;
+}
+.perf-main > span {
+  font-size: 11px;
+  text-align: right;
+}
+.perf-main strong {
+  color: #c3dba8;
+}
+.diagnostics dl {
+  margin: 0;
+}
+.diagnostics dl > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #63857822;
+}
+.diagnostics dd {
+  margin: 0;
+  color: #e4e9dc;
+}
+.diagnostics p {
+  font-size: 9px;
+  color: #7f9a8d;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .diagnostic-toggle {
+    display: none;
+  }
+  .topbar nav {
+    gap: 0;
+  }
+  .topbar .icon-button {
+    width: 27px;
+  }
+  .topbar .icon-button svg {
+    width: 16px;
+  }
+  .graphics-grid {
+    gap: 17px 12px;
+  }
+  .graphics-checks {
+    grid-template-columns: 1fr;
+  }
+  .graphics-panel {
+    padding: 22px;
+  }
+  .diagnostics {
+    right: 12px;
+    top: 75px;
+    width: 260px;
+  }
+  .render-status {
+    bottom: 280px;
+    max-width: 85%;
+    width: max-content;
+  }
+  .rear-mirror {
+    top: 205px;
+  }
+  .topbar .brand {
+    font-size: 22px;
+  }
+  .topbar .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (min-width: 761px) {
+  .app.cockpit .dashboard {
+    width: 284px;
+    right: auto;
+    display: block;
+    padding: 16px;
+  }
+  .app.cockpit .speed-cluster {
+    justify-content: center;
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .app.cockpit .speed > strong {
+    font-size: 42px;
+  }
+  .app.cockpit .speed {
+    min-width: 65px;
+  }
+  .app.cockpit .limit-sign {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+    border-width: 3px;
+  }
+  .app.cockpit .gear-display {
+    padding-left: 14px;
+  }
+  .app.cockpit .gear-display strong {
+    font-size: 28px;
+  }
+  .app.cockpit .drive-options {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .app.cockpit .map-card {
+    left: auto;
+    right: 24px;
+    bottom: 58px;
+    width: 170px;
+  }
+  .app.cockpit .map-card > svg {
+    max-height: 140px;
+  }
+}
+.benchmark-warning {
+  color: #e0b66d !important;
 }

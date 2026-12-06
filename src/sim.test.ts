@@ -1,12 +1,82 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createState, step, fault, score, shift, isRoad } from "./sim";
+import { FixedStep } from "./engine/fixedStep";
+import { overlaps } from "./engine/collision";
+import { trafficPose } from "./engine/traffic";
+import {
+  AdaptiveResolution,
+  preset,
+  sanitizeGraphics,
+} from "./engine/settings";
 const config = {
   mode: "exam",
   manual: false,
   weather: "sun",
   night: false,
 } as const;
+test("trafego conserva continuidade nas esquinas e na volta completa", () => {
+  const straight = 101.6,
+    segment = straight + (Math.PI * 7) / 2;
+  for (const d of [straight, segment, segment * 2, segment * 4]) {
+    const a = trafficPose(d - 0.001),
+      b = trafficPose(d + 0.001);
+    assert.ok(Math.hypot(a.x - b.x, a.z - b.z) < 0.003);
+    assert.ok(
+      Math.abs(
+        Math.atan2(
+          Math.sin(a.heading - b.heading),
+          Math.cos(a.heading - b.heading),
+        ),
+      ) < 0.001,
+    );
+  }
+});
+
+test("mesma simulacao fisica em telas de 30, 60 e 144 Hz", () => {
+  function drive(fps: number) {
+    const s = createState({ ...config, mode: "free" });
+    Object.assign(s, {
+      running: true,
+      engine: true,
+      belt: true,
+      handbrake: false,
+    });
+    const fixed = new FixedStep();
+    for (let i = 0; i < fps * 4; i++)
+      fixed.advance(1 / fps, (dt) =>
+        step(s, { throttle: 0.35, brake: 0, steer: 0, clutch: 0 }, dt),
+      );
+    return s;
+  }
+  const a = drive(30),
+    b = drive(60),
+    c = drive(144);
+  assert.ok(Math.abs(a.z - b.z) < 1e-8);
+  assert.ok(Math.abs(a.z - c.z) < 1e-8);
+  assert.ok(Math.abs(a.elapsed - 4) < 1e-8);
+});
+test("timestep limita recuperacao apos travamento sem entrar em espiral", () => {
+  const fixed = new FixedStep();
+  let steps = 0;
+  const alpha = fixed.advance(3, () => steps++);
+  assert.equal(steps, 30);
+  assert.equal(fixed.dropped, 2.75);
+  assert.ok(alpha < 1);
+});
+test("colisao orientada distingue veiculos paralelos e cruzados", () => {
+  assert.equal(overlaps(0, 0, 0, 1.8, 4, 2.1, 0, 0, 1.8, 4), false);
+  assert.equal(overlaps(0, 0, 0, 1.8, 4, 1, 0, Math.PI / 2, 1.8, 4), true);
+  assert.equal(overlaps(0, 0, 0, 1.8, 4, 0, 8, 0, 1.8, 4), false);
+});
+test("qualidade automatica reage a frames lentos e respeita limite", () => {
+  const adaptive = new AdaptiveResolution(0.85);
+  for (let i = 0; i < 20; i++) adaptive.sample(35, 1000 / 60);
+  assert.equal(adaptive.scale, 0.5);
+  const g = sanitizeGraphics({ ...preset("high"), scale: 8, distance: -5 });
+  assert.equal(g.scale, 1.5);
+  assert.equal(g.distance, 100);
+});
 test("inicia parado e só avança após iniciar; pausa congela tempo", () => {
   const s = createState(config);
   step(s, { throttle: 1, brake: 0, steer: 0, clutch: 0 }, 0.02);

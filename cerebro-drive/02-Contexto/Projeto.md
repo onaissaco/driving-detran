@@ -14,7 +14,9 @@ Repositorio autorizado: https://github.com/onaissaco/driving-detran.git, branch 
 
 Jogo inicial funcional com bairro 3D procedural, carro, circuito retangular, transito simplificado, pedestre, PARE, semaforo, limite de velocidade, estacionamento final, tres cameras, manual/automatico, chuva/noite, teclado/touch, voz opcional e historico local. Preparacao do carro precede o inicio formal do cronometro.
 
-Nao esta validado como equivalente ao exame real. Faltam trajetos reais, conversoes a esquerda, avaliacao contextual completa, fisica calibrada, espelhos com imagem traseira e modelos de qualidade comercial. Nao afirmar graficos perfeitos ou precisao de 100%.
+Na versao 0.2, a arquitetura foi separada em sistemas de ambiente/PBR, veiculo, audio, pos-processamento, fisica fixa, colisao, trafego e diagnostico. Ha interior e retrovisor ao vivo, pintura com clearcoat, mapas CC0 ate 2K, HDRI, reflexos por probe, SMAA/SSAO/bloom opcionais, sintese sonora original e seis perfis graficos. Consulte [[Renderizacao-e-audio]] e [[Qualidade-0.2-e-profiling]] apenas quando pertinentes.
+
+Nao esta validado como equivalente ao exame real. Faltam trajetos reais, conversoes a esquerda, avaliacao contextual completa, fisica calibrada e modelos de qualidade comercial. Nao afirmar graficos perfeitos, padrao AAA, FPS garantido ou precisao de 100%.
 
 ## Consultas direcionadas
 

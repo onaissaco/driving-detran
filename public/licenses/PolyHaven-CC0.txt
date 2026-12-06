@@ -1,0 +1,17 @@
+Drive SP includes the following Poly Haven assets under CC0:
+
+industrial_sunset_02, 1K Radiance HDR environment
+https://polyhaven.com/a/industrial_sunset_02
+
+asphalt_02, 1K and 2K diffuse, OpenGL normal and roughness maps
+https://polyhaven.com/a/asphalt_02
+
+concrete_wall_006, 1K and 2K diffuse, OpenGL normal and roughness maps
+https://polyhaven.com/a/concrete_wall_006
+
+Source and license: https://polyhaven.com/license
+CC0 legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Downloaded from the official Poly Haven API/CDN on 2026-12-06.
+No assets from the reference games or their brand logos are included.
+The vehicle geometry, foliage texture and synthesized audio are original
+project resources, not extracted from third-party games.

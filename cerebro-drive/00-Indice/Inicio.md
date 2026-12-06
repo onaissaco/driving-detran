@@ -35,5 +35,7 @@ Crie as pastas temáticas quando houver conteúdo relevante. Nenhum conhecimento
 - [[Portas-da-VPS]]: portas documentadas e seleção sem conflito.
 - [[Craft-Anything]]: instalação local do MCP.
 - [[Validacao-inicial]]: verificações e pendências da primeira versão.
+- [[Renderizacao-e-audio]]: arquitetura gráfica, física, áudio e limites da versão 0.2.
+- [[Qualidade-0.2-e-profiling]]: medições, testes e limites da verificação.
 
 Assinatura: Codex

@@ -13,11 +13,17 @@ import {
   Play,
   RotateCcw,
   ShieldCheck,
+  Settings2,
+  Activity,
   Volume2,
   VolumeX,
   X,
 } from "lucide-react";
 import World from "./World";
+import GraphicsPanel, { Diagnostics } from "./GraphicsPanel";
+import { loadGraphics, type Graphics } from "./engine/settings";
+import { DrivingAudio } from "./engine/audio";
+import type { Metrics } from "./engine/metrics";
 import {
   createState,
   route,
@@ -77,8 +83,22 @@ export default function App() {
   const [, render] = useState(0),
     [setup, setSetup] = useState(true),
     [panel, setPanel] = useState<"help" | "rules" | "history" | null>(null);
-  const [quality, setQuality] = useState(true),
-    [voice, setVoice] = useState(false);
+  const [voice, setVoice] = useState(false);
+  const [graphics, setGraphics] = useState(loadGraphics),
+    [graphicsOpen, setGraphicsOpen] = useState(false),
+    [diagnostics, setDiagnostics] = useState(false),
+    [metrics, setMetrics] = useState<Metrics | null>(null);
+  const [sound, setSound] = useState(true),
+    [volume, setVolume] = useState(0.55);
+  const audioRef = useRef<DrivingAudio | null>(null);
+  if (!audioRef.current) audioRef.current = new DrivingAudio();
+  const audio = audioRef.current;
+  useEffect(() => () => audio.dispose(), [audio]);
+  useEffect(() => audio.volume(volume), [audio, volume]);
+  useEffect(
+    () => audio.setPaused(sim.paused || sim.finished),
+    [audio, sim.paused, sim.finished],
+  );
   const [history, setHistory] = useState<Saved[]>(() => {
     try {
       return JSON.parse(localStorage.getItem("drive-sp-results") || "[]").slice(
@@ -160,14 +180,21 @@ export default function App() {
           (k.has("KeyA") || k.has("ArrowLeft") ? 1 : 0) -
           (k.has("KeyD") || k.has("ArrowRight") ? 1 : 0),
         clutch: k.has("ShiftLeft") || k.has("ShiftRight") ? 1 : 0,
+        horn: k.has("KeyH"),
       };
     };
     const down = (e: KeyboardEvent) => {
+      if (e.code === "F3") {
+        e.preventDefault();
+        setDiagnostics((v) => !v);
+        return;
+      }
       if (
         e.target instanceof HTMLInputElement ||
         e.target instanceof HTMLSelectElement ||
         setup ||
         panel ||
+        graphicsOpen ||
         sim.finished
       )
         return;
@@ -205,7 +232,7 @@ export default function App() {
       window.removeEventListener("blur", blur);
       document.removeEventListener("visibilitychange", visibility);
     };
-  }, [action, setup, panel, sim, resetInputs, update]);
+  }, [action, setup, panel, sim, resetInputs, update, graphicsOpen]);
   const instruction =
     sim.mode === "free"
       ? "Explore o bairro. Mantenha a direita e respeite a sinalização."
@@ -251,6 +278,7 @@ export default function App() {
     }
   });
   const begin = () => {
+    if (sound) void audio.unlock().catch(() => setSound(false));
     resetInputs();
     const next = createState(config);
     setSim(next);
@@ -263,7 +291,7 @@ export default function App() {
     resetInputs();
     setPanel(p);
   };
-  const touch = (key: keyof Controls, value: number) => ({
+  const touch = (key: Exclude<keyof Controls, "horn">, value: number) => ({
     onPointerDown: (e: React.PointerEvent<HTMLButtonElement>) => {
       e.currentTarget.setPointerCapture(e.pointerId);
       input.current[key] = value;
@@ -277,8 +305,37 @@ export default function App() {
   });
   const gear = sim.gear === -1 ? "R" : sim.gear === 0 ? "N" : sim.gear;
   return (
-    <main className="app">
-      <World state={sim} input={input} onTick={update} quality={quality} />
+    <main className={`app ${sim.camera === "cockpit" ? "cockpit" : ""}`}>
+      <World
+        state={sim}
+        input={input}
+        onTick={update}
+        graphics={graphics}
+        audio={audio}
+        onMetrics={setMetrics}
+      />
+      {diagnostics && (
+        <Diagnostics metrics={metrics} close={() => setDiagnostics(false)} />
+      )}
+      {graphicsOpen && (
+        <GraphicsPanel
+          value={graphics}
+          volume={volume}
+          setVolume={setVolume}
+          onDiagnostics={() => {
+            setGraphicsOpen(false);
+            setDiagnostics(true);
+          }}
+          close={() => setGraphicsOpen(false)}
+          apply={(g: Graphics) => {
+            setGraphics(g);
+            try {
+              localStorage.setItem("drive-sp-graphics", JSON.stringify(g));
+            } catch {}
+            setGraphicsOpen(false);
+          }}
+        />
+      )}
       <header className="topbar">
         <button
           className="brand"
@@ -303,6 +360,44 @@ export default function App() {
           <span className="badge">CAT. B</span>
         </div>
         <nav aria-label="Opções do simulador">
+          <button
+            className="icon-button"
+            aria-label={
+              sound ? "Desativar áudio do carro" : "Ativar áudio do carro"
+            }
+            title="Motor, pneus e ambiente"
+            onClick={() => {
+              if (sound) {
+                audio.mute();
+                setSound(false);
+              } else {
+                void audio
+                  .unlock()
+                  .then(() => setSound(true))
+                  .catch(() => setSound(false));
+              }
+            }}
+          >
+            {sound ? "♫" : "♪"}
+          </button>
+          <button
+            className="icon-button"
+            aria-label="Gráficos e som"
+            onClick={() => {
+              sim.paused = true;
+              resetInputs();
+              setGraphicsOpen(true);
+            }}
+          >
+            <Settings2 size={18} />
+          </button>
+          <button
+            className="icon-button diagnostic-toggle"
+            aria-label="Diagnóstico de desempenho (F3)"
+            onClick={() => setDiagnostics((v) => !v)}
+          >
+            <Activity size={18} />
+          </button>
           <button
             className="icon-button"
             onClick={() => setVoice((v) => !v)}
@@ -338,6 +433,7 @@ export default function App() {
           </button>
           <button
             className="pause-button"
+            aria-label={sim.paused ? "Continuar" : "Pausar"}
             onClick={pause}
             disabled={!sim.running || sim.finished}
           >
@@ -611,20 +707,6 @@ export default function App() {
           </div>
         </div>
       </section>
-      {sim.camera === "cockpit" && (
-        <div className="cockpit-frame" aria-hidden="true">
-          <div
-            className="steering-wheel"
-            style={{
-              transform: `translateX(-50%) rotate(${-sim.steer * 110}deg)`,
-            }}
-          >
-            <span />
-            <i />
-          </div>
-          <div className="dash-rim" />
-        </div>
-      )}
       <div className="touch-controls">
         <div>
           <button aria-label="Virar à esquerda" {...touch("steer", 1)}>
@@ -894,6 +976,8 @@ export default function App() {
                     ["Shift", "Segurar a embreagem"],
                     ["1 a 5 / 0 / R", "Marchas / neutro / ré"],
                     ["C", "Trocar câmera"],
+                    ["H", "Buzina"],
+                    ["F3", "Diagnóstico de desempenho"],
                     ["P / Esc", "Pausar"],
                   ].map(([k, label]) => (
                     <div key={k}>
@@ -912,14 +996,12 @@ export default function App() {
                   em neutro e acione o freio de estacionamento. No celular, use
                   os pedais e as setas na tela.
                 </p>
-                <label className="check-label">
-                  <input
-                    type="checkbox"
-                    checked={quality}
-                    onChange={(e) => setQuality(e.target.checked)}
-                  />{" "}
-                  Qualidade alta com sombras (desative em aparelhos lentos)
-                </label>
+                <button
+                  className="text-button"
+                  onClick={() => setGraphicsOpen(true)}
+                >
+                  Configurar gráficos e áudio
+                </button>
               </>
             ) : panel === "rules" ? (
               <>

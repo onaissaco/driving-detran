@@ -6,7 +6,7 @@ atualizado: 2026-12-06
 
 # Hospedagem no Windows Server
 
-O usuario confirmou que sua VPS usa Windows Server. Este guia publica um site estatico no IIS; nao exige Docker, banco de dados ou processo Node permanente. Os comandos nao foram executados na VPS.
+O usuario confirmou que sua VPS usa Windows Server e informou o checkout em `C:\Users\Administrator\Desktop\driving-detran`. Se ele ja estiver clonado, nao repita o clone; atualize com git pull. Este guia publica um site estatico no IIS; nao exige Docker, banco de dados ou processo Node permanente. Os comandos nao foram executados na VPS.
 
 ## 1. Preparar a VPS uma vez
 
@@ -26,12 +26,12 @@ Install-WindowsFeature Web-Server, Web-Static-Content, Web-Default-Doc, Web-Http
 
 ## 2. Clonar e compilar
 
-Escolha uma pasta para os fontes. O exemplo usa `C:\apps\driving-detran` e publica em outra pasta, `C:\sites\driving-detran`:
+Escolha uma pasta para os fontes. O exemplo usa `C:\Users\Administrator\Desktop\driving-detran` e publica em outra pasta, `C:\sites\driving-detran`:
 
 ```powershell
-New-Item -ItemType Directory -Path C:\apps -Force
-git clone https://github.com/onaissaco/driving-detran.git C:\apps\driving-detran
-cd C:\apps\driving-detran
+New-Item -ItemType Directory -Path C:\Users\Administrator\Desktop -Force
+git clone https://github.com/onaissaco/driving-detran.git C:\Users\Administrator\Desktop\driving-detran
+cd C:\Users\Administrator\Desktop\driving-detran
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\deploy-windows.ps1
 ```
 
@@ -46,7 +46,7 @@ As configuracoes locais consultadas documentam DanxUp em 3000, DanxUpProcess em 
 A primeira opcao do Drive SP e **3180**. No PowerShell como administrador, execute:
 
 ```powershell
-cd C:\apps\driving-detran
+cd C:\Users\Administrator\Desktop\driving-detran
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup-iis.ps1
 ```
 
@@ -66,14 +66,14 @@ Nao inicie uma segunda instancia de Caddy nem reutilize 80/443. Se o IIS ainda n
 Para que **apenas `git pull`** tambem publique o site, habilite o hook versionado uma vez, somente no checkout da VPS:
 
 ```powershell
-cd C:\apps\driving-detran
+cd C:\Users\Administrator\Desktop\driving-detran
 git config --local core.hooksPath .githooks
 ```
 
 A partir dai:
 
 ```powershell
-cd C:\apps\driving-detran
+cd C:\Users\Administrator\Desktop\driving-detran
 git pull --ff-only origin main
 ```
 
@@ -84,7 +84,7 @@ Para desativar a publicacao automatica: `git config --local --unset core.hooksPa
 Sem hook, atualize e publique manualmente:
 
 ```powershell
-cd C:\apps\driving-detran
+cd C:\Users\Administrator\Desktop\driving-detran
 git pull --ff-only origin main
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\deploy-windows.ps1
 ```
@@ -92,7 +92,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\deploy-windows.ps1
 Ou execute em um comando, com o pull incluido no script, **apenas se o hook estiver desativado** para evitar duas publicacoes:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\apps\driving-detran\scripts\deploy-windows.ps1 -Pull
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\Administrator\Desktop\driving-detran\scripts\deploy-windows.ps1 -Pull
 ```
 
 O build e necessario porque o navegador recebe JavaScript compilado, nao os fontes TypeScript. Se um teste ou o build falhar, a etapa de copia nao e executada. Mantenha alteracoes de codigo no GitHub; nao edite manualmente o site publicado. Atualize a pagina ao concluir; os arquivos em `assets` possuem hash no nome e cache longo, enquanto o HTML tem cache de cinco minutos.

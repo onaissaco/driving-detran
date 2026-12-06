@@ -5,6 +5,7 @@ export type Controls = {
   brake: number;
   steer: number;
   clutch: number;
+  horn?: boolean;
 };
 export type Fault = {
   id: string;
@@ -98,6 +99,14 @@ export function createState(config: Config): SimState {
     turnChecked: false,
     safetyInterrupted: false,
     indicatorStartHeading: 0,
+    acceleration: 0,
+    lateral: 0,
+    slip: 0,
+    pitch: 0,
+    roll: 0,
+    pitchVelocity: 0,
+    rollVelocity: 0,
+    clutchEngagement: 0,
   };
 }
 export type SimState = Config & {
@@ -133,6 +142,14 @@ export type SimState = Config & {
   turnChecked: boolean;
   safetyInterrupted: boolean;
   indicatorStartHeading: number;
+  acceleration: number;
+  lateral: number;
+  slip: number;
+  pitch: number;
+  roll: number;
+  pitchVelocity: number;
+  rollVelocity: number;
+  clutchEngagement: number;
 };
 export const score = (s: SimState) =>
   s.faults.reduce((sum, f) => sum + f.points, 0);
@@ -173,28 +190,64 @@ export function isRoad(x: number, z: number) {
     (Math.abs(Math.abs(z) - 55) < 6.1 && Math.abs(x) < 61)
   );
 }
+const GEAR_RATIOS = [0, 3.55, 1.96, 1.28, 0.95, 0.76];
 export function step(s: SimState, c: Controls, dt: number) {
   if (!s.running || s.paused || s.finished) return;
   dt = Math.min(dt, 0.05);
   s.elapsed += dt;
-  s.steer += (c.steer - s.steer) * Math.min(dt * 5, 1);
-  if (!s.manual && s.gear > 0)
-    s.gear = Math.min(5, 1 + Math.floor(Math.abs(s.speed) / 5)) as Gear;
-  const engaged = s.manual ? 1 - c.clutch : 1;
-  const maxSpeed = s.gear === -1 ? 3.3 : [0, 7.5, 13, 20, 27, 35][s.gear];
+  const throttle = Math.max(0, Math.min(1, c.throttle));
+  const speedBefore = s.speed;
+  s.steer +=
+    (Math.max(-1, Math.min(1, c.steer)) - s.steer) * (1 - Math.exp(-dt * 6));
+  const ratios = GEAR_RATIOS,
+    finalDrive = 4.1,
+    radius = 0.31;
+  if (!s.manual && s.gear > 0) {
+    const wheelRpm = ((Math.abs(s.speed) / radius) * 60) / (Math.PI * 2);
+    const rpm = wheelRpm * ratios[s.gear] * finalDrive;
+    if (rpm > 4100 && s.gear < 5) s.gear = (s.gear + 1) as Gear;
+    if (rpm < 1400 && s.gear > 1) s.gear = (s.gear - 1) as Gear;
+  }
+  s.clutchEngagement +=
+    ((s.manual ? 1 - c.clutch : 1) - s.clutchEngagement) *
+    (1 - Math.exp(-dt * 8));
+  const engaged = s.clutchEngagement;
+  const ratio = s.gear === -1 ? 3.3 : ratios[s.gear];
+  const coupledRpm =
+    (((Math.abs(s.speed) / radius) * 60) / (Math.PI * 2)) * ratio * finalDrive;
+  const targetRpm = s.engine
+    ? Math.max(
+        850,
+        coupledRpm * engaged + (850 + throttle * 4600) * (1 - engaged),
+      )
+    : 0;
+  s.rpm += (targetRpm - s.rpm) * (1 - Math.exp(-dt * 9));
+  const torque =
+    145 * Math.max(0.35, 1 - Math.pow((Math.max(850, s.rpm) - 3400) / 4300, 2));
   const drive =
-    s.engine && s.gear !== 0
-      ? c.throttle * 3.3 * engaged * (s.gear < 0 ? -1 : 1)
+    s.engine && s.gear !== 0 && s.rpm < 6500
+      ? ((throttle * torque * ratio * finalDrive * 0.88) / radius / 1180) *
+        engaged *
+        Math.sign(s.gear)
       : 0;
-  const friction = 0.12 + Math.abs(s.speed) * 0.025;
-  const brake =
-    c.brake * (s.weather === "rain" ? 5 : 7) + (s.handbrake ? 12 : 0);
+  const grip = s.weather === "rain" ? 0.63 : 0.95;
+  const drag = (0.5 * 1.225 * 0.32 * 2.1 * s.speed * s.speed) / 1180;
+  const friction =
+    0.12 +
+    drag +
+    (s.engine && engaged > 0.8 && throttle < 0.05
+      ? Math.abs(s.speed) * 0.035
+      : 0);
+  const brake = Math.min(
+    grip * 9.81,
+    Math.max(0, c.brake) * 8.8 + (s.handbrake ? 11 : 0),
+  );
   const prevX = s.x,
     prevZ = s.z;
-  s.speed += drive * dt;
+  s.speed += Math.max(-grip * 9.81, Math.min(grip * 9.81, drive)) * dt;
   const resistance = (friction + brake) * dt;
   s.speed = Math.sign(s.speed) * Math.max(0, Math.abs(s.speed) - resistance);
-  if (Math.abs(s.speed) > maxSpeed && maxSpeed > 0) s.speed *= 1 - dt * 2;
+  if (s.gear === -1 && s.speed < -4.5) s.speed = Math.max(-4.5, s.speed);
   if (
     s.manual &&
     s.engine &&
@@ -206,15 +259,26 @@ export function step(s: SimState, c: Controls, dt: number) {
     s.engine = false;
     warn(s, "Motor apagou. Embreagem, neutro e ligue novamente.");
   }
-  s.heading += (s.speed / 2.65) * Math.tan(s.steer * 0.52) * dt;
+  const steeringAngle =
+    (s.steer * 0.55) / (1 + Math.pow(Math.abs(s.speed) / 19, 2));
+  const desiredYaw = (s.speed / 2.65) * Math.tan(steeringAngle);
+  s.lateral = s.speed * desiredYaw;
+  s.slip = Math.max(0, Math.abs(s.lateral) - grip * 9.81);
+  const yaw =
+    desiredYaw *
+    Math.min(1, (grip * 9.81) / Math.max(0.01, Math.abs(s.lateral)));
+  s.heading += yaw * dt;
   s.x -= Math.sin(s.heading) * s.speed * dt;
   s.z -= Math.cos(s.heading) * s.speed * dt;
   s.distance += Math.abs(s.speed) * dt;
-  s.rpm = s.engine
-    ? 850 +
-      (Math.abs(s.speed) / Math.max(1, Math.abs(s.gear))) * 520 +
-      c.clutch * c.throttle * 2100
-    : 0;
+  s.acceleration = (s.speed - speedBefore) / dt;
+  // Damped suspension response driven by longitudinal/lateral load transfer.
+  s.pitchVelocity +=
+    (-s.acceleration * 0.012 - s.pitch) * dt * 65 - s.pitchVelocity * dt * 13;
+  s.rollVelocity +=
+    (-s.lateral * 0.014 - s.roll) * dt * 60 - s.rollVelocity * dt * 12;
+  s.pitch = Math.max(-0.09, Math.min(0.09, s.pitch + s.pitchVelocity * dt));
+  s.roll = Math.max(-0.1, Math.min(0.1, s.roll + s.rollVelocity * dt));
   if (Math.abs(s.speed) > 0.6) {
     if (!s.belt)
       fault(s, "belt", "Conduzir sem cinto de segurança", 4, "CTB, art. 167");

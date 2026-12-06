@@ -1,0 +1,77 @@
+{
+  "autor": "Codex",
+  "atualizado": "2026-12-06",
+  "recursos": [
+    {
+      "path": "public/assets/environment/industrial_sunset_02_1k.hdr",
+      "bytes": 1610744,
+      "sha256": "43ad8b5ae5de42a6d0123ed063ba6867488c2f90adf24efdf051781952b5e9cb"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-diff-2k.jpg",
+      "bytes": 3075676,
+      "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-diff.jpg",
+      "bytes": 731707,
+      "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-nor_gl-2k.jpg",
+      "bytes": 4943950,
+      "sha256": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-nor_gl.jpg",
+      "bytes": 1240122,
+      "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-rough-2k.jpg",
+      "bytes": 2230457,
+      "sha256": "b9a516b61b7040a9245ac206642d5f767ad9589a0169c4a1668221429e8a998c"
+    },
+    {
+      "path": "public/assets/materials/asphalt_02-rough.jpg",
+      "bytes": 544032,
+      "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-diff-2k.jpg",
+      "bytes": 3109558,
+      "sha256": "daee26f5b5dae37e3fb2947c64f4045fd4e6d3b89884eb0d878ba6414746e8e8"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-diff.jpg",
+      "bytes": 769415,
+      "sha256": "fea247dd085cd05d8deb335234c834764d622029da351f8bcc8913935316bacd"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-nor_gl-2k.jpg",
+      "bytes": 4939794,
+      "sha256": "22bd9c17a6dfe3441f671cba1b40e2329767c79b6472004d1633aeac368d5210"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-nor_gl.jpg",
+      "bytes": 1195078,
+      "sha256": "4ff16bb96fc2df3ef71d22007151aff1d8bf7cb10a493d3f8e973213a99dd428"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-rough-2k.jpg",
+      "bytes": 1102752,
+      "sha256": "4c463e871c50def9252c38a81e06624ff2fcd8c9ffcdd54534524efacba286ed"
+    },
+    {
+      "path": "public/assets/materials/concrete_wall_006-rough.jpg",
+      "bytes": 255004,
+      "sha256": "ceee98c940b8f1e49169af880497aa60eaae5de0ac5b3603aa753b76f687c455"
+    }
+  ],
+  "tags": [
+    "recursos",
+    "cc0",
+    "codex"
+  ],
+  "licenca": "https://polyhaven.com/license"
+}
