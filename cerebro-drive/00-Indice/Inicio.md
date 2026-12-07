@@ -33,6 +33,7 @@ Crie as pastas temáticas quando houver conteúdo relevante. Nenhum conhecimento
 - [[Analise-das-referencias-e-regras-SP]]: pesquisa e limitações.
 - [[Hospedagem-Windows-Server]]: instalação e atualização na VPS.
 - [[Portas-da-VPS]]: portas documentadas e seleção sem conflito.
+- [[Incidente-boot-2026-12-06]]: falha de inicialização e recuperação da conexão da VPS.
 - [[Craft-Anything]]: instalação local do MCP.
 - [[Validacao-inicial]]: verificações e pendências da primeira versão.
 - [[Renderizacao-e-audio]]: arquitetura gráfica, física, áudio e limites da versão 0.2.
